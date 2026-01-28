@@ -1,0 +1,22 @@
+cat > .gitignore << 'EOF'
+# Large model files
+qa_model_output/*.bin
+qa_model_output/*.safetensors
+qa_checkpoints/
+logs/
+ 
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+ 
+# Jupyter checkpoints
+.ipynb_checkpoints/
+ 
+# OS files
+.DS_Store
+Thumbs.db
+EOF
